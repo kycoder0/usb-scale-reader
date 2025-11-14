@@ -1,0 +1,34 @@
+{
+  "name": "@kycoder/usb-scale-reader",
+  "version": "0.0.2",
+  "description": "A library to discover and get readings from common scales used in manufacturing or lab environments",
+  "license": "ISC",
+  "author": "Trevor Rice",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/usb-scale-reader.umd.cjs",
+  "module": "./dist/usb-scale-reader.js",
+  "exports": {
+    ".": {
+      "import": "./dist/usb-scale-reader.js",
+      "require": "./dist/usb-scale-reader.umd.cjs",
+      "types": "./dist/types/scale.d.ts",
+      "browser": "./dist/usb-scale-reader.iife.js"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsc",
+    "preview": "vite preview",
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/w3c-web-hid": "^1.0.6",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.2",
+    "vitest": "^4.0.9"
+  }
+}
